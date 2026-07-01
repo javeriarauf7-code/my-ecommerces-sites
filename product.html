@@ -1,0 +1,441 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Product</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header include karo -->
+    <div id="header"></div>
+
+    <!-- Page content -->
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <i class="ti ti-chevron-right"></i>
+      <a href="#">Clothings</a>
+      <i class="ti ti-chevron-right"></i>
+      <a href="#">Men's wear</a>
+      <i class="ti ti-chevron-right"></i>
+      <a>Summer clothing</a>
+    </div>
+
+    <div class="shop-wrapper">
+      <!-- LEFT SIDEBAR -->
+      <div class="sidebar">
+        <!-- Category -->
+        <div class="sidebar-section">
+          <div class="sidebar-heading">
+            <h4>Category</h4>
+            <i class="ti ti-chevron-up"></i>
+          </div>
+          <ul class="sidebar-list">
+            <li class="active">Mobile accessory</li>
+            <li>Electronics</li>
+            <li>Smartphones</li>
+            <li>Modern tech</li>
+            <li><a href="#" class="see-all">See all</a></li>
+          </ul>
+        </div>
+
+        <hr class="divider" />
+
+        <!-- Brands -->
+        <div class="sidebar-section">
+          <div class="sidebar-heading">
+            <h4>Brands</h4>
+            <i class="ti ti-chevron-up"></i>
+          </div>
+          <ul class="sidebar-list">
+            <li>
+              <label class="checkbox-item">
+                <input type="checkbox" /> Samsung
+              </label>
+            </li>
+            <li>
+              <label class="checkbox-item">
+                <input type="checkbox" /> Apple
+              </label>
+            </li>
+            <li>
+              <label class="checkbox-item">
+                <input type="checkbox" /> Huawei
+              </label>
+            </li>
+            <li>
+              <label class="checkbox-item">
+                <input type="checkbox" /> Pocco
+              </label>
+            </li>
+            <li>
+              <label class="checkbox-item">
+                <input type="checkbox" /> Lenovo
+              </label>
+            </li>
+            <li><a href="#" class="see-all">See all</a></li>
+          </ul>
+          <hr class="divider" />
+          <div class="sidebar-heading">
+            <h4>Features</h4>
+            <i class="ti ti-chevron-up"></i>
+          </div>
+          <ul class="sidebar-list">
+            <li>
+              <label class="checkbox-item">
+                <input type="checkbox" />Metallic
+              </label>
+            </li>
+            <li>
+              <label class="checkbox-item">
+                <input type="checkbox" />Plastic cover
+              </label>
+            </li>
+            <li>
+              <label class="checkbox-item">
+                <input type="checkbox" />8B Ram
+              </label>
+            </li>
+            <li>
+              <label class="checkbox-item">
+                <input type="checkbox" />Super Power
+              </label>
+            </li>
+            <li>
+              <label class="checkbox-item">
+                <input type="checkbox" />Large
+              </label>
+            </li>
+            <li><a href="#" class="see-all">See all</a></li>
+          </ul>
+          <hr class="divider" />
+          <div class="sidebar-heading">
+            <h4>Price Range</h4>
+            <i class="ti ti-chevron-up"></i>
+          </div>
+          <div class="price-range">
+            <!-- Slider -->
+            <div class="range-slider">
+              <input
+                type="range"
+                class="range-min"
+                min="0"
+                max="999999"
+                value="0"
+              />
+              <input
+                type="range"
+                class="range-max"
+                min="0"
+                max="999999"
+                value="999999"
+              />
+            </div>
+
+            <!-- Min Max Inputs -->
+            <div class="range-inputs">
+              <div class="range-input-box">
+                <label>Min</label>
+                <input type="number" class="range-input" placeholder="0" />
+              </div>
+              <div class="range-input-box">
+                <label>Max</label>
+                <input type="number" class="range-input" placeholder="999999" />
+              </div>
+            </div>
+            <!-- Apply Button -->
+            <button class="apply-btn">Apply</button>
+          </div>
+          <hr class="divider" />
+          <div class="sidebar-heading">
+            <h4>Condition</h4>
+            <i class="ti ti-chevron-up"></i>
+          </div>
+          <ul class="sidebar-list">
+            <li>
+              <label class="checkbox-item">
+                <input type="radio" checked />Any
+              </label>
+            </li>
+            <li>
+              <label class="checkbox-item">
+                <input type="radio" />Refurbished
+              </label>
+            </li>
+            <li>
+              <label class="checkbox-item">
+                <input type="radio" />Brand New
+              </label>
+            </li>
+            <li>
+              <label class="checkbox-item">
+                <input type="radio" />Old items
+              </label>
+            </li>
+          </ul>
+          <hr class="divider" />
+          <div class="sidebar-heading">
+            <h4>Rating</h4>
+            <i class="ti ti-chevron-up"></i>
+          </div>
+          <div class="rating-list">
+            <label class="rating-item">
+              <input type="checkbox" />
+              <div class="stars">
+                <i class="ti ti-star-filled"></i>
+                <i class="ti ti-star-filled"></i>
+                <i class="ti ti-star-filled"></i>
+                <i class="ti ti-star-filled"></i>
+                <i class="ti ti-star-filled"></i>
+              </div>
+            </label>
+
+            <label class="rating-item">
+              <input type="checkbox" />
+              <div class="stars">
+                <i class="ti ti-star-filled"></i>
+                <i class="ti ti-star-filled"></i>
+                <i class="ti ti-star-filled"></i>
+                <i class="ti ti-star-filled"></i>
+                <i class="ti ti-star"></i>
+              </div>
+            </label>
+
+            <label class="rating-item">
+              <input type="checkbox" />
+              <div class="stars">
+                <i class="ti ti-star-filled"></i>
+                <i class="ti ti-star-filled"></i>
+                <i class="ti ti-star-filled"></i>
+                <i class="ti ti-star"></i>
+                <i class="ti ti-star"></i>
+              </div>
+            </label>
+
+            <label class="rating-item">
+              <input type="checkbox" />
+              <div class="stars">
+                <i class="ti ti-star-filled"></i>
+                <i class="ti ti-star-filled"></i>
+                <i class="ti ti-star"></i>
+                <i class="ti ti-star"></i>
+                <i class="ti ti-star"></i>
+              </div>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT CONTENT -->
+      <div class="shop-content">
+        <!-- Top Filter Bar -->
+        <div class="filter-bar">
+          <p>12,911 items in <strong>Mobile accessory</strong></p>
+          <div class="filter-right">
+            <label class="verified-check">
+              <img src="assets/check.png" alt="" />
+              <!-- <input type="checkbox" checked class="blue-checked" /> -->
+              Verified only
+            </label>
+            <select class="filter-select">
+              <option>Featured</option>
+              <option>Price: Low to High</option>
+              <option>Price: High to Low</option>
+            </select>
+            <div class="view-btns">
+              <img src="assets/btn-group.png" alt="btn" />
+              <!-- <button class="view-btn active">
+                <i class="ti ti-layout-grid"></i>
+              </button>
+              <button class="view-btn1">
+                <i class="ti ti-list"></i>
+              </button> -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Card -->
+        <div class="product-list-card">
+          <img src="assets/phone.png" alt="Phone" />
+          <div class="product-list-info">
+            <h4 class="product-list-name">
+              Canon Camera EOS 2000, Black 10x zoom
+            </h4>
+            <div class="product-list-price">
+              <span class="price-new">$998.00</span>
+              <span class="price-old">$1128.00</span>
+            </div>
+            <div class="product-list-meta">
+              <span class="stars">★★★★☆</span>
+              <span class="rating">7.5</span>
+              <span class="dot">•</span>
+              <span class="orders">154 orders</span>
+              <span class="dot">•</span>
+              <span class="free-ship">Free Shipping</span>
+            </div>
+            <p class="product-list-desc">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua
+            </p>
+            <a href="#" class="view-details">View details</a>
+          </div>
+          <button class="wish-btn">
+            <i class="ti ti-heart"></i>
+          </button>
+        </div>
+        <div class="product-list-card">
+          <img src="assets/image 32.png" alt="Phone" />
+          <div class="product-list-info">
+            <h4 class="product-list-name">
+              Canon Camera EOS 2000, Black 10x zoom
+            </h4>
+            <div class="product-list-price">
+              <span class="price-new">$998.00</span>
+              <span class="price-old">$1128.00</span>
+            </div>
+            <div class="product-list-meta">
+              <span class="stars">★★★★☆</span>
+              <span class="rating">7.5</span>
+              <span class="dot">•</span>
+              <span class="orders">154 orders</span>
+              <span class="dot">•</span>
+              <span class="free-ship">Free Shipping</span>
+            </div>
+            <p class="product-list-desc">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua
+            </p>
+            <a href="#" class="view-details">View details</a>
+          </div>
+          <button class="wish-btn">
+            <i class="ti ti-heart"></i>
+          </button>
+        </div>
+        <div class="product-list-card">
+          <img src="assets/laptops.png" alt="Phone" />
+          <div class="product-list-info">
+            <h4 class="product-list-name">
+              Canon Camera EOS 2000, Black 10x zoom
+            </h4>
+            <div class="product-list-price">
+              <span class="price-new">$998.00</span>
+              <span class="price-old">$1128.00</span>
+            </div>
+            <div class="product-list-meta">
+              <span class="stars">★★★★☆</span>
+              <span class="rating">7.5</span>
+              <span class="dot">•</span>
+              <span class="orders">154 orders</span>
+              <span class="dot">•</span>
+              <span class="free-ship">Free Shipping</span>
+            </div>
+            <p class="product-list-desc">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua
+            </p>
+            <a href="#" class="view-details">View details</a>
+          </div>
+          <button class="wish-btn">
+            <i class="ti ti-heart"></i>
+          </button>
+        </div>
+        <div class="product-list-card">
+          <img src="assets/image 86.png" alt="Phone" />
+          <div class="product-list-info">
+            <h4 class="product-list-name">
+              Canon Camera EOS 2000, Black 10x zoom
+            </h4>
+            <div class="product-list-price">
+              <span class="price-new">$998.00</span>
+              <span class="price-old">$1128.00</span>
+            </div>
+            <div class="product-list-meta">
+              <span class="stars">★★★★☆</span>
+              <span class="rating">7.5</span>
+              <span class="dot">•</span>
+              <span class="orders">154 orders</span>
+              <span class="dot">•</span>
+              <span class="free-ship">Free Shipping</span>
+            </div>
+            <p class="product-list-desc">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua
+            </p>
+            <a href="#" class="view-details">View details</a>
+          </div>
+          <button class="wish-btn">
+            <i class="ti ti-heart"></i>
+          </button>
+        </div>
+        <div class="product-list-card">
+          <img src="assets/1.png" alt="Phone" />
+          <div class="product-list-info">
+            <h4 class="product-list-name">
+              Canon Camera EOS 2000, Black 10x zoom
+            </h4>
+            <div class="product-list-price">
+              <span class="price-new">$998.00</span>
+              <span class="price-old">$1128.00</span>
+            </div>
+            <div class="product-list-meta">
+              <span class="stars">★★★★☆</span>
+              <span class="rating">7.5</span>
+              <span class="dot">•</span>
+              <span class="orders">154 orders</span>
+              <span class="dot">•</span>
+              <span class="free-ship">Free Shipping</span>
+            </div>
+            <p class="product-list-desc">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua
+            </p>
+            <a href="#" class="view-details">View details</a>
+          </div>
+          <button class="wish-btn">
+            <i class="ti ti-heart"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="pagination-bar">
+      <!-- Show 10 Dropdown -->
+      <select class="show-select">
+        <option>Show 10</option>
+        <option>Show 20</option>
+        <option>Show 30</option>
+        <option>Show 50</option>
+      </select>
+
+      <!-- Pagination Buttons -->
+      <div class="pagination">
+        <button class="page-btn">
+          <i class="ti ti-chevron-left"></i>
+        </button>
+        <button class="page-btn active">1</button>
+        <button class="page-btn">2</button>
+        <button class="page-btn">3</button>
+        <button class="page-btn">
+          <i class="ti ti-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+    <div id="footer"></div>
+    <!-- JavaScript se header load karo -->
+    <script>
+      fetch("header.html")
+        .then((res) => res.text())
+        .then((data) => {
+          document.getElementById("header").innerHTML = data;
+        });
+    </script>
+
+    <script>
+      fetch("footer.html")
+        .then((res) => res.text())
+        .then((data) => {
+          document.getElementById("footer").innerHTML = data;
+        });
+    </script>
+  </body>
+</html>
